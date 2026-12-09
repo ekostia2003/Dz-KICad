@@ -1,0 +1,3 @@
+[submodule "ECAD libs"]
+	path = ECAD libs
+	url = https://github.com/ekostia2003/ECAD-libs.git
