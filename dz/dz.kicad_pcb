@@ -1378,7 +1378,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8009596240"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1386,6 +1386,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8009596240"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e044d863-4a1c-4b5c-b061-29cd6b0081a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2821,7 +2834,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8009596240"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2829,6 +2842,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8009596240"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66215663-f6fb-4f1c-b464-6c2fc61ea7a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3833,7 +3859,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8009596240"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3841,6 +3867,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8009596240"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "529d6091-7035-466c-abaa-31b9acb24d8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6038,6 +6077,19 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "8009596240"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5f0f2e4-2144-4a5a-a992-4e5bde3d451b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "F_TSSOP14_05-08-1650_ADI F_TSSOP14_05-08-1650_ADI-M F_TSSOP14_05-08-1650_ADI-L")
 		(path "/9d7b9c5c-1f77-4ba4-b8f6-e08f15b6ab19")
 		(sheetname "/")
@@ -7684,6 +7736,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8025481804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e949c37c-9ccf-499d-9d70-9f2f1eb388bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9387,7 +9452,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8009596240"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9395,6 +9460,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8009596240"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8efff9e0-d175-4a4b-8352-68008ee1d48b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10988,7 +11066,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8009596240"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10996,6 +11074,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8009596240"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f48294fb-320b-4266-8f72-503b5bd9cabd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
